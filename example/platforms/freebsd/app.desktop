@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=permission_handler_example
+Icon=permission_handler_example
+Exec=permission_handler_example
+Terminal=false
+Categories=Utility;

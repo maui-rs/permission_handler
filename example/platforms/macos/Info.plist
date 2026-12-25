@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Demonstrate camera permission requests without capturing an image.</string>
+  <key>CFBundleIdentifier</key><string>rs.maui.permission-handler-example</string>
+  <key>CFBundleIconFile</key><string>AppIcon.icns</string>
+  <key>CFBundleName</key><string>permission_handler_example</string>
+  <key>CFBundleExecutable</key><string>permission_handler_example</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>1.0.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+</dict></plist>
