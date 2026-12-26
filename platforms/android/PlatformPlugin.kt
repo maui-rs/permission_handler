@@ -229,7 +229,7 @@ object PlatformPlugin {
                     ask(i + 1)
                 }
             } catch (e: Exception) {
-                done(null, e.toString())
+                done(null, MauiPluginHost.failure(e))
             }
         }
         ask(0)

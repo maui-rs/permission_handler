@@ -1,6 +1,6 @@
 [package]
 name = "permission_handler"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 rust-version = "1.97"
 description = "Check and request system permissions and open app settings for MAUI"
@@ -16,10 +16,12 @@ org = "rs.maui"
 [package.metadata.maui.plugin]
 
 [dependencies]
-maui_plugin = { version = ">=0.9.14", features = ["host"] }
+maui_plugin = { version = ">=0.9.15", features = ["host"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 anyhow = "1"
+async-lock = "3.4"
+
 [target.'cfg(target_os="windows")'.dependencies]
 windows = { version = "0.62", features = ["ApplicationModel","Devices_Geolocation","Devices_Enumeration","Security_Authorization_AppCapabilityAccess","System","Foundation"] }
 
@@ -29,6 +31,10 @@ wasm-bindgen-futures = "0.4"
 js-sys = "0.3"
 
 [dev-dependencies]
+maui_plugin = { version = ">=0.9.15", features = ["test-support"] }
 futures-lite = "2"
 
 [workspace]
+
+[build-dependencies]
+maui_plugin = { version = ">=0.9.15", features = ["swiftpm"] }
