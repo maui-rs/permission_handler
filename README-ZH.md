@@ -2,7 +2,7 @@
 
 [English](https://github.com/maui-rs/permission_handler/blob/main/README.md) · 简体中文
 
-在 [MAUI](https://maui.rs) 中查询和申请权限、检查系统服务状态及打开应用设置。
+查询和申请权限、检查系统服务状态及打开应用设置。
 
 ## 开始使用
 
@@ -29,7 +29,7 @@ if status.is_granted() {
 }
 ```
 
-从系统设置返回后，调用 `refresh()` 可重新检查已查询的权限，不弹出授权窗口。订阅者会收到首次查询结果和后续变化。iOS 的 `Permission::Assistant` 需要启用 Siri 并配置 `NSSiriUsageDescription`。
+应用回到前台或桌面窗口重新激活时，插件会重新检查已查询的权限，不弹出授权窗口。也可以随时调用 `refresh()` 主动检查。订阅者会收到首次查询结果和后续变化。iOS 的 `Permission::Assistant` 需要启用 Siri 并配置 `NSSiriUsageDescription`。
 
 ## 平台与配置
 

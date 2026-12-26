@@ -2,7 +2,7 @@
 
 English · [简体中文](https://github.com/maui-rs/permission_handler/blob/main/README-ZH.md)
 
-Check and request permissions in [MAUI](https://maui.rs), inspect related system services and open app settings.
+Check and request permissions, inspect related system services and open app settings.
 
 ## Getting started
 
@@ -29,7 +29,7 @@ if status.is_granted() {
 }
 ```
 
-Call `refresh()` after returning from system settings to recheck previously queried permissions without showing a prompt. Subscribers receive the initial state and subsequent changes. For `Permission::Assistant` on iOS, configure Siri and `NSSiriUsageDescription`.
+When the app resumes or a desktop window regains focus, the plugin rechecks previously queried permissions without prompting. Call `refresh()` to recheck them at any time. Subscribers receive the initial state and subsequent changes. For `Permission::Assistant` on iOS, configure Siri and `NSSiriUsageDescription`.
 
 ## Platforms and configuration
 
